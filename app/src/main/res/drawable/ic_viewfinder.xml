@@ -1,16 +1,16 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="280dp" android:height="160dp"
     android:viewportWidth="280" android:viewportHeight="160">
-    <path android:fillColor="#00000000" android:strokeColor="@color/fm_ink"
+    <path android:fillColor="#00000000" android:strokeColor="@color/fm_cocoa"
         android:strokeWidth="4" android:strokeLineCap="round"
         android:pathData="M4,44 V20 A16,16 0 0 1 20,4 H44"/>
-    <path android:fillColor="#00000000" android:strokeColor="@color/fm_ink"
+    <path android:fillColor="#00000000" android:strokeColor="@color/fm_cocoa"
         android:strokeWidth="4" android:strokeLineCap="round"
         android:pathData="M236,4 H260 A16,16 0 0 1 276,20 V44"/>
-    <path android:fillColor="#00000000" android:strokeColor="@color/fm_ink"
+    <path android:fillColor="#00000000" android:strokeColor="@color/fm_cocoa"
         android:strokeWidth="4" android:strokeLineCap="round"
         android:pathData="M276,116 V140 A16,16 0 0 1 260,156 H236"/>
-    <path android:fillColor="#00000000" android:strokeColor="@color/fm_ink"
+    <path android:fillColor="#00000000" android:strokeColor="@color/fm_cocoa"
         android:strokeWidth="4" android:strokeLineCap="round"
         android:pathData="M44,156 H20 A16,16 0 0 1 4,140 V116"/>
 </vector>

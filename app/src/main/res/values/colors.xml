@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="fm_enamel">#F2F4F0</color>
-    <color name="fm_ink">#1C2B23</color>
-    <color name="fm_muted">#65726A</color>
-    <color name="fm_line">#D3D9D1</color>
-    <color name="fm_sticker">#F3C846</color>
-    <color name="fm_chili">#D63F2A</color>
-    <color name="fm_leaf">#2E7A46</color>
-    <color name="fm_white">#FFFFFF</color>
+    <color name="fm_cream">#FFF8F0</color>   <!-- Warm Cream: background -->
+    <color name="fm_cocoa">#352D29</color>   <!-- Dark Cocoa: main text -->
+    <color name="fm_peach">#FFB88C</color>   <!-- Peach: main accent -->
+    <color name="fm_sage">#82A987</color>    <!-- Sage Green: buttons -->
+    <color name="fm_coral">#F28B68</color>   <!-- Soft Coral: highlight -->
+    <color name="fm_mist">#E5EFE3</color>    <!-- Muted Green: secondary cards -->
+    <color name="fm_muted">#6F645D</color>   <!-- secondary text, darker than the palette for readability -->
+    <color name="fm_line">#E7DBCF</color>    <!-- hairlines -->
 </resources>

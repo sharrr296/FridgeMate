@@ -3,7 +3,7 @@
     android:id="@+id/detailRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fm_enamel">
+    android:background="@color/fm_cream">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -24,7 +24,7 @@
             android:focusable="true"
             android:padding="12dp"
             android:src="@drawable/ic_back"
-            android:tint="@color/fm_ink" />
+            android:tint="@color/fm_cocoa" />
 
         <TextView
             android:id="@+id/tvDetailName"
@@ -33,7 +33,7 @@
             android:layout_marginTop="16dp"
             android:fontFamily="@font/bricolage_bold"
             android:lineSpacingMultiplier="0.95"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="32sp" />
 
         <TextView
@@ -56,7 +56,7 @@
             android:layout_marginTop="20dp"
             android:fontFamily="@font/bricolage_bold"
             android:text="@string/ingredients"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="20sp" />
 
         <TextView
@@ -65,7 +65,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:lineSpacingExtra="6dp"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="16sp" />
 
         <TextView
@@ -74,7 +74,7 @@
             android:layout_marginTop="28dp"
             android:fontFamily="@font/bricolage_bold"
             android:text="@string/steps"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="20sp" />
 
         <TextView
@@ -83,7 +83,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:lineSpacingExtra="6dp"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="16sp" />
     </LinearLayout>
 </ScrollView>

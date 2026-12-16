@@ -3,7 +3,7 @@
     android:id="@+id/scanRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fm_enamel"
+    android:background="@color/fm_cream"
     android:orientation="vertical">
 
     <LinearLayout
@@ -24,7 +24,7 @@
             android:focusable="true"
             android:padding="12dp"
             android:src="@drawable/ic_back"
-            android:tint="@color/fm_ink" />
+            android:tint="@color/fm_cocoa" />
 
         <TextView
             android:layout_width="wrap_content"
@@ -32,7 +32,7 @@
             android:layout_marginStart="4dp"
             android:fontFamily="@font/bricolage_bold"
             android:text="@string/scan_title"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="22sp" />
     </LinearLayout>
 
@@ -59,7 +59,7 @@
             android:layout_height="match_parent"
             android:gravity="center"
             android:text="@string/camera_placeholder"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="15sp" />
 
         <TextView
@@ -74,7 +74,7 @@
             android:paddingEnd="8dp"
             android:paddingBottom="4dp"
             android:text="Tomato 96%"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="13sp"
             android:textStyle="bold" />
     </FrameLayout>
@@ -93,7 +93,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/bricolage_bold"
             android:text="@string/detected_title"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="20sp" />
 
         <View
@@ -107,7 +107,7 @@
             android:layout_height="48dp"
             android:gravity="center_vertical"
             android:text="Tomato"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="16sp" />
 
         <View
@@ -120,7 +120,7 @@
             android:layout_height="48dp"
             android:gravity="center_vertical"
             android:text="Egg"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="16sp" />
 
         <View
@@ -144,7 +144,7 @@
                 android:focusable="true"
                 android:gravity="center"
                 android:text="@string/retake"
-                android:textColor="@color/fm_ink"
+                android:textColor="@color/fm_cocoa"
                 android:textSize="15sp"
                 android:textStyle="bold" />
 
@@ -154,12 +154,12 @@
                 android:layout_height="match_parent"
                 android:layout_marginStart="10dp"
                 android:layout_weight="1.4"
-                android:background="@drawable/bg_button_ink"
+                android:background="@drawable/bg_button_primary"
                 android:clickable="true"
                 android:focusable="true"
                 android:gravity="center"
                 android:text="@string/find_recipes"
-                android:textColor="@color/fm_white"
+                android:textColor="@color/fm_cocoa"
                 android:textSize="15sp"
                 android:textStyle="bold" />
         </LinearLayout>
