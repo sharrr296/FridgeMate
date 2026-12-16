@@ -3,7 +3,7 @@
     android:id="@+id/savedRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fm_enamel"
+    android:background="@color/fm_cream"
     android:orientation="vertical">
 
     <TextView
@@ -15,7 +15,7 @@
         android:paddingEnd="20dp"
         android:paddingBottom="8dp"
         android:text="@string/saved_title"
-        android:textColor="@color/fm_ink"
+        android:textColor="@color/fm_cocoa"
         android:textSize="30sp" />
 
     <LinearLayout
@@ -33,7 +33,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/bricolage_bold"
             android:text="@string/saved_empty_title"
-            android:textColor="@color/fm_ink"
+            android:textColor="@color/fm_cocoa"
             android:textSize="20sp" />
 
         <TextView
