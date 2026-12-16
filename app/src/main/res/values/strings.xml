@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FridgeMate</string>
+    <string name="back">Back</string>
+
+    <string name="home_title">What’s in your fridge?</string>
+    <string name="home_subtitle">Photograph what you have. Get recipes that use it.</string>
+    <string name="scan_ingredients">Scan ingredients</string>
+    <string name="upload_gallery">Choose from gallery</string>
+    <string name="known_ingredients">Ingredients it knows</string>
+
+    <string name="scan_title">Scan</string>
+    <string name="camera_placeholder">Camera preview will appear here</string>
+    <string name="detected_title">2 ingredients detected</string>
+    <string name="retake">Retake</string>
+    <string name="find_recipes">Find recipes</string>
+
+
+    <string name="chat_title">Recipes</string>
+    <string name="chat_using">Using: %1$s</string>
+    <string name="chat_no_ingredients">No ingredients yet</string>
+    <string name="chat_ask_ingredients">Tell me what you have in your fridge and I’ll suggest recipes.</string>
+    <string name="chat_hint">Ask about recipes</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_thinking">Looking for recipes…</string>
+    <string name="chip_other">Show me other recipes</string>
+    <string name="chip_faster">Something faster</string>
+    <string name="chip_mild">Nothing spicy</string>
+
+    <string name="saved_title">Saved</string>
+    <string name="saved_empty_title">Nothing saved yet</string>
+    <string name="saved_empty_body">Recipes you save will show up here.</string>
+
+    <string name="ingredients">Ingredients</string>
+    <string name="steps">Steps</string>
+
+    <string name="home">Home</string>
+    <string name="scan">Scan</string>
+    <string name="saved">Saved</string>
+</resources>

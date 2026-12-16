@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light-only theme: the UI is designed on a light surface. -->
+    <style name="Base.Theme.FridgeMate" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/fm_ink</item>
+        <item name="colorControlActivated">@color/fm_ink</item>
+        <item name="android:windowBackground">@color/fm_enamel</item>
+        <item name="android:textColorPrimary">@color/fm_ink</item>
+        <item name="android:fontFamily">@font/jakarta</item>
+        <item name="fontFamily">@font/jakarta</item>
+    </style>
+
+    <style name="Theme.FridgeMate" parent="Base.Theme.FridgeMate" />
+</resources>

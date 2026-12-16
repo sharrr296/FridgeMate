@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fm_enamel">#F2F4F0</color>
+    <color name="fm_ink">#1C2B23</color>
+    <color name="fm_muted">#65726A</color>
+    <color name="fm_line">#D3D9D1</color>
+    <color name="fm_sticker">#F3C846</color>
+    <color name="fm_chili">#D63F2A</color>
+    <color name="fm_leaf">#2E7A46</color>
+    <color name="fm_white">#FFFFFF</color>
+</resources>
